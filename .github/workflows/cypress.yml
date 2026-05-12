@@ -23,5 +23,5 @@ jobs:
       if: ${{ !cancelled() }}
       with:
         name: cypress-html-report
-        path: reports/html
+        path: cypress/reports/html
         retention-days: 30
